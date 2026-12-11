@@ -1,0 +1,24 @@
+registry,prefix,artifact_type,artifacts,with_public_url,with_embedding,min_year,max_year,role,edges,distinct_people
+USPTO Granted Patents,granted_patent,granted_patent,967484,967484,26712,2021,2026,named_inventor,2880942,1080728
+U.S. SBIR / STTR,sbir_award,sbir_award,225137,0,169655,1983,2026,principal_investigator,115964,42641
+U.S. NRC ADAMS,nrc_filing,nrc_filing,84440,84440,0,1953,2026,,,
+Author Corpus (ORCID/OpenAlex),author_corpus,author_corpus,82576,82576,0,,,,,
+U.S. Geological Survey,usgs_report,usgs_report,75404,75404,7100,1950,2026,,,
+IETF Datatracker,ietf_document,ietf_document,48942,48942,7080,,,,,
+NASA Technical Reports Server,ntrs_report,ntrs_report,40501,40501,24737,2015,2026,,,
+NRCan GEOSCAN,nrcan_report,nrcan_report,37702,37702,7100,1950,2026,,,
+BRGM InfoTerre,brgm_report,brgm_report,22281,22281,6033,1950,2026,,,
+U.S. Forest Service Treesearch,treesearch_report,treesearch_report,17698,17698,7064,1950,2026,author,45844,19047
+German Aerospace Center eLib,dlr_report,dlr_report,17515,17515,7099,1957,2027,,,
+U.S. NIST,nist_report,nist_report,16593,16593,1125,1950,2026,,,
+JAEA JOPSS,jaea_report,jaea_report,14751,14751,7080,1957,2026,,,
+U.S. NOAA,noaa_report,noaa_report,14681,14681,6386,1966,2026,author,41576,20795
+U.S. Army Corps ERDC,erdc_report,erdc_report,14515,14515,7084,1950,2026,author,40973,11934
+U.S. DOT ROSA P,rosap_report,rosap_report,12185,12185,7100,1955,2026,,,
+Fraunhofer Publica,fraunhofer_report,fraunhofer_report,9479,9479,4618,1965,2026,,,
+UK NERC Open Research Archive,nora_report,nora_report,8583,8583,4822,1951,2026,,,
+U.S. DOE OSTI,osti_report,osti_report,8165,8165,7100,2015,2026,,,
+SEC EDGAR Mining Exhibits,mining_report,mining_report,6979,6979,0,2001,2026,,,
+SINTEF Research Reports,sintef_report,sintef_report,6944,6944,3953,1973,2026,,,
+NRC Canada Publications,nparc_report,nparc_report,6745,6745,3651,1950,2026,,,
+Technical Competitions,hackathon,contest_event,1513,795,0,,,,,
